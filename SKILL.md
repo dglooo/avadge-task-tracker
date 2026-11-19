@@ -5,6 +5,8 @@ description: Работа с task-трекером AVADGE через MCP-сер�
 
 # Task-трекер AVADGE
 
+> **Вызов инструментов (с 20.11.2026).** MCP `avadge` показывает только `search_tools`, `describe_tool`, `call_tool`. Имя известно → `call_tool(name="tasks_whoami", arguments={…})`; схема аргументов → `describe_tool(name)`; имя неизвестно → `search_tools(query)` (по-русски или префикс `tasks_`). Имена ниже — это `name` для `call_tool`.
+
 Одна таблица задач на всех: чекеры находят автоматически, человек ставит руками,
 ассистент заводит по итогам аудита. Панель — `https://avadge.com/management/tasks`,
 инструменты — MCP-сервер `avadge`, группы `tasks_*` и `notes_*`.
